@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Brew Haven Coffee</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f5f5f5;
+}
+
+/* HERO SECTION */
+
+.hero{
+background-image:url("https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb");
+height:400px;
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+background:rgba(0,0,0,0.5);
+padding:20px;
+border-radius:10px;
+}
+
+/* NAVIGATION */
+
+nav{
+background:#3e2723;
+text-align:center;
+padding:15px;
+}
+
+nav a{
+color:white;
+margin:20px;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ffd54f;
+}
+
+/* SECTIONS */
+
+section{
+padding:60px;
+}
+
+h2{
+text-align:center;
+color:#3e2723;
+margin-bottom:30px;
+}
+
+/* ABOUT */
+
+.about{
+max-width:800px;
+margin:auto;
+text-align:center;
+font-size:18px;
+}
+
+/* VALUES */
+
+.values{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.value-card{
+background:white;
+padding:25px;
+width:250px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+/* PRODUCTS */
+
+.products{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.product{
+background:white;
+width:220px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+text-align:center;
+padding:20px;
+transition:0.3s;
+}
+
+.product:hover{
+transform:scale(1.05);
+}
+
+.product img{
+width:100%;
+border-radius:10px;
+}
+
+.price{
+font-weight:bold;
+color:#2e7d32;
+}
+
+/* GALLERY */
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.gallery img{
+width:250px;
+border-radius:10px;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+background:#3e2723;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<div class="hero">
+<h1>Brew Haven Coffee ☕</h1>
+</div>
+
+<!-- NAVIGATION -->
+
+<nav>
+<a href="#about">About</a>
+<a href="#values">Core Values</a>
+<a href="#products">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2>Company Profile</h2>
+
+<div class="about">
+<p>
+Brew Haven Coffee is a cozy café that serves freshly brewed coffee,
+delicious pastries, and refreshing drinks. Our café is designed to be
+a relaxing space where customers can enjoy quality coffee while
+studying, working, or spending time with friends.
+</p>
+
+<p>
+We believe great coffee brings people together and creates memorable moments.
+</p>
+</div>
+
+</section>
+
+<!-- VALUES -->
+
+<section id="values">
+
+<h2>Core Values</h2>
+
+<div class="values">
+
+<div class="value-card">
+<h3>Mission</h3>
+<p>To serve fresh and high-quality coffee with excellent customer service.</p>
+</div>
+
+<div class="value-card">
+<h3>Vision</h3>
+<p>To become one of the most loved coffee shops in the community.</p>
+</div>
+
+<div class="value-card">
+<h3>Goals</h3>
+<p>Expand our menu, grow our customers, and open new café branches.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- MENU -->
+
+<section id="products">
+
+<h2>Our Menu</h2>
+
+<div class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+<h3>Latte</h3>
+<p>Smooth espresso with milk</p>
+<p class="price">$3.50</p>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+<h3>Cappuccino</h3>
+<p>Rich coffee with foam</p>
+<p class="price">$3.00</p>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+<h3>Iced Coffee</h3>
+<p>Refreshing cold brew</p>
+<p class="price">$2.50</p>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0">
+<h3>Croissant</h3>
+<p>Buttery French pastry</p>
+<p class="price">$2.00</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+<h2>Café Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31">
+<img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247">
+<img src="https://images.unsplash.com/photo-1461988320302-91bde64fc8e4">
+<img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187">
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2>Contact Information</h2>
+
+<div class="contact">
+<p>Email: brewhaven@email.com</p>
+<p>Phone: +63 912 345 6789</p>
+<p>Location: Cebu City, Philippines</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Brew Haven Coffee</p>
+</footer>
+
+</body>
+</html>
